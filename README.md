@@ -43,7 +43,7 @@
 | 🐧 **Linux** (x86_64, incl. WSL2) | ✅ Available | Command below, or `Masterstrap-linux-x64.tar.gz` from [Releases](https://github.com/Masterstrap/Masterstrap/releases/latest) |
 | 🤖 **Android** | ✅ Available | [Google Play](https://play.google.com/store/apps/details?id=com.masterstrap.app) or APK on [masterstrap.org/download](https://masterstrap.org/download/) |
 | 🍎 **iOS** | ✅ Available | IPA on [masterstrap.org/download](https://masterstrap.org/download/) |
-| 💻 **macOS** | ✅ Available  | from [Releases](https://github.com/Masterstrap/Masterstrap/releases/latest |
+| 💻 **macOS** | ✅ Available  | from [Releases](https://github.com/Masterstrap/Masterstrap/releases/latest) |
 
 ---
 
