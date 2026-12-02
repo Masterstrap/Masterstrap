@@ -1,21 +1,67 @@
-MIT License
+MASTERSTRAP PROPRIETARY LICENSE AND TERMS OF USE
 
-Copyright (c) 2026 Masterstrap
+Copyright (c) 2026 Masterstrap (https://masterstrap.org)
+All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. OWNERSHIP AND RESERVATION OF RIGHTS
+All software, source code, compiled executables, installers, libraries, packages
+(including but not limited to Windows .exe, macOS .dmg/.tar.gz, Linux archives,
+Android .apk, and iOS .ipa artifacts published via GitHub Releases or official
+Masterstrap domains), cloud API responses, FastFlag preset configurations and
+catalogs, localization/translation datasets, visual assets, logos, icons, and
+trademarks associated with Masterstrap (collectively, the "Materials") are the
+exclusive copyrighted and proprietary property of Masterstrap. Except as
+expressly granted in Section 2, no license or right—express, implied, or by
+estoppel—is granted under any copyright, trademark, trade secret, or other
+intellectual property right.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. LIMITED PERSONAL USE GRANT
+Subject to continuous compliance with this License and the Terms of Service at
+https://masterstrap.org, Masterstrap grants end users a revocable, non-exclusive,
+non-transferable, non-sublicensable, personal license solely to download and
+execute unmodified official compiled Release binaries on devices owned or
+controlled by the user, and to inspect repository source files strictly for
+personal security verification and educational review.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. STRICT PROHIBITIONS
+Without prior written authorization signed by Masterstrap, you may NOT:
+  (a) Copy, fork for redistribution, publish, mirror, re-host, sublicense, sell,
+      or distribute the Materials, in whole or in part, whether free of charge
+      or commercially, in source or binary form;
+  (b) Create derivative works, ports, translations into other programming
+      languages, or competing software incorporating any part of the Materials;
+  (c) Reverse engineer, decompile, disassemble, unpack, scrape, dump, or extract
+      embedded resources, FastFlag presets, preset catalogs, memory offsets,
+      localization bundles, or protocol/API schemas from Masterstrap binaries,
+      installers, or network endpoints;
+  (d) Remove, alter, obscure, or falsify any copyright, trademark, attribution,
+      or license notice in the Materials;
+  (e) Use the "Masterstrap" name, logos, screenshots, or trade dress in a manner
+      that causes confusion, disparagement, or false association.
+
+4. SCOPE AND HISTORICAL COMMIT CLARIFICATION
+This License governs the repository and all Masterstrap Releases from its
+effective commit date forward. Any permissive license previously present in
+earlier Git commits applied strictly and exclusively to the specific source and
+image files physically committed inside the public Git tree at that historical
+timestamp. At no time were Masterstrap compiled Release binaries, commercial
+NativeAOT/mobile/desktop builds, private server endpoints, FastFlag preset
+databases/JSON catalogs, or multi-language localization bundles licensed under
+the MIT License or any other open-source license.
+
+5. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+THE MATERIALS ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO
+EVENT SHALL MASTERSTRAP OR ITS AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE MATERIALS OR THE USE THEREOF.
+
+6. TERMINATION AND ENFORCEMENT
+Any breach of this License automatically and immediately terminates all rights
+granted herein without notice. Unauthorized reproduction, extraction, or
+distribution of the Materials constitutes copyright infringement and will be
+enforced via DMCA takedown notices, platform abuse reports, and civil or
+criminal legal remedies to the fullest extent permitted by law.
+
+Official Contact & Licensing Inquiries: contact@masterstrap.org
