@@ -8,20 +8,15 @@
 *A modern, fast, and secure bootstrapper / fastflag manager for Roblox.*
 
 [![Downloads](https://img.shields.io/badge/downloads-400k-white)](https://github.com/Masterstrap/Masterstrap/releases/tag/Masterstrap)
-[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/Masterstrap/Masterstrap/blob/main/LICENSE)
-[![Latest Release](https://img.shields.io/badge/release-v3.2.2-blueviolet)](https://github.com/Masterstrap/Masterstrap/releases)
+[![License](https://img.shields.io/badge/license-Proprietary-red)](https://github.com/Masterstrap/Masterstrap/blob/main/LICENSE)
+[![Latest Release](https://img.shields.io/badge/release-v3.4.0-blueviolet)](https://github.com/Masterstrap/Masterstrap/releases)
 [![Discord](https://img.shields.io/badge/discord-10k_online-blue?logo=discord&logoColor=white)](https://discord.com/invite/T7ntt9dq3e)
 
-**Windows** · **Linux** · **Android** · **iOS** · **macOS** *(coming soon)*
+**Windows** · **Linux** · **Android** · **iOS** · **macOS**
 
 </div>
 
 ---
-
-## **What Is Masterstrap**
-
-**Masterstrap is an open source project distributed under a commercial model where we sell the compiled software. By making the source code fully public, we ensure absolute transparency and proven security, delivering a premium, risk free environment unlike generic free utilities that often compromise your system with unverified hidden scripts.**
-
 
 ## Star History
 
