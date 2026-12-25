@@ -7,9 +7,9 @@
 
 *A modern, fast, and secure bootstrapper / fastflag manager for Roblox.*
 
-[![Downloads](https://img.shields.io/badge/downloads-400k-white)](https://github.com/Masterstrap/Masterstrap/releases/tag/Masterstrap)
+[![Downloads](https://img.shields.io/badge/downloads-400k-white)](https://github.com/Masterstrap/Masterstrap/releases/latest)
 [![License](https://img.shields.io/badge/license-Proprietary-red)](https://github.com/Masterstrap/Masterstrap/blob/main/LICENSE)
-[![Latest Release](https://img.shields.io/badge/release-v3.4.0-blueviolet)](https://github.com/Masterstrap/Masterstrap/releases)
+[![Latest Release](https://img.shields.io/badge/release-v3.4.2-blueviolet)](https://github.com/Masterstrap/Masterstrap/releases/latest)
 [![Discord](https://img.shields.io/badge/discord-10k_online-blue?logo=discord&logoColor=white)](https://discord.com/invite/T7ntt9dq3e)
 
 **Windows** · **Linux** · **Android** · **iOS** · **macOS**
@@ -38,7 +38,7 @@
 | 🐧 **Linux** (x86_64, incl. WSL2) | ✅ Available | Command below, or `Masterstrap-linux-x64.tar.gz` from [Releases](https://github.com/Masterstrap/Masterstrap/releases/latest) |
 | 🤖 **Android** | ✅ Available | [Google Play](https://play.google.com/store/apps/details?id=com.masterstrap.app) or APK on [masterstrap.org/download](https://masterstrap.org/download/) |
 | 🍎 **iOS** | ✅ Available | IPA on [masterstrap.org/download](https://masterstrap.org/download/) |
-| 💻 **macOS** | ✅ Available  | from [Releases](https://github.com/Masterstrap/Masterstrap/releases/latest) |
+| 💻 **macOS** | ✅ Available  | From [Releases](https://github.com/Masterstrap/Masterstrap/releases/latest) |
 
 ---
 
